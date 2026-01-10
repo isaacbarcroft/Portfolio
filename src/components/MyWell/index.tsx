@@ -1,6 +1,6 @@
-import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
-import { Container, Title, Text, GradientText } from "../Greeting/styles";
+import { motion } from "framer-motion"
+import { Link } from "react-router-dom"
+import { Container, Title, Text, GradientText } from "../Greeting/styles"
 
 const MyWell = () => (
   <Container>
@@ -16,11 +16,13 @@ const MyWell = () => (
     >
       <Title>My Well Ministry</Title>
       <Text>
-        I work full time as a software engineer at My Well, a non-profit
-        organization that provides financial services to churches and
-        non-profits. I'm responsible for maintaining and developing new features
-        for the company's web application, which is built with React and
-        TypeScript.
+        At My Well, I worked as a full-stack engineer on a nonprofit fintech
+        platform used for digital giving and financial services. I was part of
+        the team responsible for a major platform rewrite from Reason (OCaml) to
+        Node.js, TypeScript, and React Native. My work spanned backend services,
+        web apps, and the React Native mobile app, including Apple Pay
+        integration, biometric login, and large-scale frontend migrations
+        focused on performance and maintainability.
       </Text>
       <Link className="link" to="https://www.mywell.org/" target="_blank">
         <GradientText>My Well</GradientText>
@@ -34,5 +36,5 @@ const MyWell = () => (
       </div>
     </motion.div>
   </Container>
-);
-export default MyWell;
+)
+export default MyWell

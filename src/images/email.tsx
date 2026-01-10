@@ -12,7 +12,7 @@ const EmailIcon: React.FC = () => {
     navigator.clipboard.writeText("isaacbarcroft@gmail.com");
     setPopupVisible(false);
   };
-  const openEmailApp = (e: React.MouseEvent) => {
+  const openEmailApp = (e: React.MouseEvent<HTMLDivElement>) => {
     e.stopPropagation();
     setPopupVisible(false);
   };
