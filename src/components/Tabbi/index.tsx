@@ -14,7 +14,7 @@ const Tabbi = () => (
       transition={{ duration: 0.6 }}
       viewport={{ amount: 0.8 }}
     >
-      <Title>React Native Application</Title>
+      <Title>FinTech Payments Platform</Title>
       <Text>
         I’m a full-stack engineer and VP of Engineering at Tabbi, where I lead
         the development of a real-time mobile payments platform for bars and
@@ -24,15 +24,15 @@ const Tabbi = () => (
         orchestration, POS integrations, mobile checkout, and high-reliability
         transaction systems.
       </Text>
-      <Link className="link" to="https://www.mywell.org/" target="_blank">
-        <GradientText>My Well</GradientText>
+      <Link className="link" to="https://www.tabbi.app/" target="_blank">
+        <GradientText>Tabbi</GradientText>
       </Link>
       <div className="tech-icon-container">
         <div className="tech-icons">React Native</div>
-        <div className="tech-icons">React</div>
+        <div className="tech-icons">Expo</div>
         <div className="tech-icons">Typescript</div>
-        <div className="tech-icons">GraphQL</div>
-        <div className="tech-icons">Next JS</div>
+        <div className="tech-icons">Node.js</div>
+        <div className="tech-icons">AWS</div>
       </div>
     </motion.div>
   </Container>

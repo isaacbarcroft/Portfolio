@@ -1,4 +1,5 @@
 import React from "react";
+import headshot from "../../assets/headshot.png";
 import { Link } from "react-router-dom";
 import {
   Container,
@@ -22,7 +23,7 @@ const Header: React.FC = () => (
     </Link>
     <Link to="/" className="link">
       <img
-        src={require("/Users/isaacbarcroft/Documents/Portfolio/Portfolio/src/assets/headshot.png")}
+        src={headshot}
         className="App-logo"
         alt="head shot"
         width="150px"

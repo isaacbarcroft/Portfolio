@@ -12,6 +12,7 @@ import res from "./assets/files/resume.pdf";
 import MyWell from "./components/MyWell";
 import Greeting from "./components/Greeting";
 import Instructor from "./components/Teaching";
+import Tabbi from "./components/Tabbi";
 
 const App = () => {
   const location = useLocation();
@@ -23,6 +24,7 @@ const App = () => {
   const mywell = location.pathname === "/mywell";
   const resume = location.pathname === "/resume";
   const teaching = location.pathname === "/teaching";
+  const tabbi = location.pathname === "/tabbi";
 
   useEffect(() => {
     if (resume) {
@@ -52,6 +54,7 @@ const App = () => {
 
         <div className="content-Container ">
           {root && <Greeting />}
+          {tabbi && <Tabbi />}
           {mywell && <MyWell />}
           {uled && <Uled />}
           {agriculture && <Nicer />}
@@ -67,8 +70,13 @@ const App = () => {
             >
               Experience
             </div>
-
+            <Link to="/tabbi" className="link">
+              <div>
+                <span className="works-links">- Tabbi</span>
+              </div>
+            </Link>
             <Link to="/teaching" className="link">
+
               <div>
                 <span className="works-links">- Instructor</span>
               </div>
