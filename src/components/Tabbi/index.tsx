@@ -16,13 +16,15 @@ const Tabbi = () => (
     >
       <Title>FinTech Payments Platform</Title>
       <Text>
-        I’m a full-stack engineer and VP of Engineering at Tabbi, where I lead
-        the development of a real-time mobile payments platform for bars and
-        restaurants. I architect and build across the stack — from React Native
-        mobile apps to cloud-native backend systems on AWS using Node.js,
-        GraphQL, and serverless infrastructure. My work centers on payments
-        orchestration, POS integrations, mobile checkout, and high-reliability
-        transaction systems.
+        As VP of Engineering at Tabbi, I own the full mobile application
+        lifecycle for a React Native/Expo consumer app — from architecture and
+        feature development to App Store releases. I architected a Turborepo
+        monorepo spanning the mobile app, a React/Vite operator dashboard, and
+        a serverless AWS backend using DynamoDB, GraphQL via AppSync, and
+        Lambda. I designed a saga-based checkout pipeline integrating Toast POS,
+        Spreedly, and Basis Theory for PCI-scoped payment processing, and led
+        the migration from a Rails/PostgreSQL monolith to a fully serverless
+        AWS stack.
       </Text>
       <Link className="link" to="https://www.tabbi.app/" target="_blank">
         <GradientText>Tabbi</GradientText>
@@ -33,6 +35,8 @@ const Tabbi = () => (
         <div className="tech-icons">Typescript</div>
         <div className="tech-icons">Node.js</div>
         <div className="tech-icons">AWS</div>
+        <div className="tech-icons">GraphQL</div>
+        <div className="tech-icons">DynamoDB</div>
       </div>
     </motion.div>
   </Container>

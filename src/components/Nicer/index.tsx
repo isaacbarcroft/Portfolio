@@ -16,7 +16,7 @@ const Greeting = () => (
     >
       <Title>Agricultural Sales Application</Title>
       <Text>
-        I collaborated with{" "}
+        I worked with{" "}
         <Link
           className="link"
           to="https://purplewrendigital.com/"
@@ -28,9 +28,10 @@ const Greeting = () => (
         <Link className="link" to="http://nicer.io" target="_blank">
           Nicer Studio
         </Link>{" "}
-        on developing an internal sales application for one of the largest
-        privately-owned companies globally. If you're curious to learn more
-        about this project, feel free to ask!
+        to build an offline-first React Native sales application for a global
+        agriculture brand. The app required local data persistence and
+        background sync to function in areas with limited connectivity, all
+        within a strict 4GB install size constraint across iOS and Android.
       </Text>
       <Link
         to="https://www.linkedin.com/feed/update/urn:li:activity:7046133779664408576/"

@@ -16,23 +16,21 @@ const MyWell = () => (
     >
       <Title>My Well Ministry</Title>
       <Text>
-        At My Well, I worked as a full-stack engineer on a nonprofit fintech
-        platform used for digital giving and financial services. I was part of
-        the team responsible for a major platform rewrite from Reason (OCaml) to
-        Node.js, TypeScript, and React Native. My work spanned backend services,
-        web apps, and the React Native mobile app, including Apple Pay
-        integration, biometric login, and large-scale frontend migrations
-        focused on performance and maintainability.
+        At My Well Ministry, I built the Giving mobile app in React Native,
+        providing digital donation tools for faith-based organizations. I
+        implemented Apple Pay integration, biometric authentication, and
+        offline-capable donation flows. I led a TypeScript migration that
+        reduced front-end load times by 40% and maintained PCI compliance and
+        99.9% uptime across payment processing systems while shipping features
+        iteratively in a small agile team.
       </Text>
       <Link className="link" to="https://www.mywell.org/" target="_blank">
         <GradientText>My Well</GradientText>
       </Link>
       <div className="tech-icon-container">
         <div className="tech-icons">React Native</div>
-        <div className="tech-icons">React</div>
         <div className="tech-icons">Typescript</div>
-        <div className="tech-icons">GraphQL</div>
-        <div className="tech-icons">Next JS</div>
+        <div className="tech-icons">Node.js</div>
       </div>
     </motion.div>
   </Container>

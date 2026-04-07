@@ -16,9 +16,7 @@ const Header: React.FC = () => (
         <Title>
           <GradientText>Isaac Barcroft</GradientText>
         </Title>
-        <SubTitle>
-          <GradientText>Software Engineer</GradientText>
-        </SubTitle>
+        <SubTitle>Software Engineer</SubTitle>
       </TitleWrapper>
     </Link>
     <Link to="/" className="link">

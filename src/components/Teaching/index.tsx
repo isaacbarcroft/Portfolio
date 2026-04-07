@@ -15,24 +15,20 @@ const Instructor = () => (
       transition={{ duration: 0.6 }}
       viewport={{ amount: 0.8 }}
     >
-      <Title>Instructing</Title>
+      <Title>Teaching Assistant</Title>
       <Text>
-        I contribute to{" "}
+        As a Teaching Assistant at{" "}
         <Link
           className="link"
           to="https://www.carolinacodeschool.org"
           target="_blank"
         >
           Carolina Code School
-        </Link>{" "}
-        as both the Teaching Assistant for the immersive 12-week course, and as
-        the Lead Instructor for the 7-night introductory web development course.
-        In my TA role, I provided vital support and foster a collaborative
-        learning environment. As the Lead Instructor, I curated a comprehensive
-        program covering HTML, CSS, JavaScript, and Git. This experience
-        enhanced my grasp of effective teaching methods, underscoring the
-        significance of cultivating an environment that empowers students to
-        excel and gain practical skills relevant to real-world scenarios.
+        </Link>
+        , I mentored 15+ full-stack bootcamp students in React, JavaScript,
+        Python, and Django through project-based learning — from first lines of
+        code to capstone projects. I led debugging sessions, code reviews, and
+        project scoping to improve student outcomes and code quality.
       </Text>
       <Link
         to="https://www.carolinacodeschool.org"
