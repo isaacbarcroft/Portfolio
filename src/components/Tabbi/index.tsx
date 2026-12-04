@@ -16,7 +16,7 @@ const Tabbi = () => (
     >
       <Title>FinTech Payments Platform</Title>
       <Text>
-        As VP of Engineering at Tabbi, I own the full mobile application
+        As VP of Engineering at Tabbi, I owned the full mobile application
         lifecycle for a React Native/Expo consumer app — from architecture and
         feature development to App Store releases. I architected a Turborepo
         monorepo spanning the mobile app, a React/Vite operator dashboard, and
