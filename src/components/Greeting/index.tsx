@@ -15,10 +15,10 @@ const Greeting = () => (
     >
       <Title>About</Title>
       <Text>
-        I'm Isaac Barcroft, a mobile-focused software engineer with 4+ years
-        of experience building and shipping React Native applications in
-        production. Based in Greenville, SC, I currently serve as VP of
-        Engineering at a social fintech startup. When I'm not coding, you'll
+        I'm Isaac Barcroft, a mobile-focused software engineer building and
+        shipping React Native applications in production. Based in Greenville,
+        SC, I currently build mobile experiences at Bookshop.org, following
+        engineering leadership work as VP of Engineering at Tabbi. When I'm not coding, you'll
         catch me on the soccer field or exploring ancient history.
       </Text>
       <Text>
