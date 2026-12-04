@@ -15,7 +15,7 @@ const experiences = [
     path: "/tabbi",
     title: "Tabbi",
     description:
-      "VP of Engineering at a social fintech startup building mobile payments and real-time tab management.",
+      "Former VP of Engineering at Tabbi, building mobile payments and real-time tab management.",
     tags: ["React Native", "Expo", "AWS", "GraphQL"],
   },
   {
